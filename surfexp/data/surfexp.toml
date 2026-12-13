@@ -254,8 +254,10 @@
   cryo_var_name = "classed_value_c"
   filepattern = "@casedir@/archive/observations/@YYYY@/@MM@/@DD@/@HH@/ob@YYYY@@MM@@DD@@HH@"
 
-[Observations.oi.rh2m]
+[observations.oi.rh2m]
   hlength = 30000
+  maxvalue = 1.0 # Clamp analysed RH2m (fraction) to [minvalue, maxvalue]
+  minvalue = 0.01
   vlength = 400
 
 [observations.oi.sd]
